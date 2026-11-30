@@ -77,6 +77,7 @@
 | Fixed command lookup in explain | [#428](https://github.com/vercel/vercel-plugin/pull/428) |
 | Improved model choice advice | [#431](https://github.com/vercel/vercel-plugin/pull/431) |
 | Closed model streams when adapters stop reading early | [#1172](https://github.com/vercel/chat/pull/1172) |
+| Fixed run results failing on one timed out read | [#5684](https://github.com/vercel/workflow/pull/5684) |
 
 </div>
 
@@ -139,6 +140,9 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Fixed OAuth error responses in MCP auth | [#205](https://github.com/vercel-labs/mcp-handler/pull/205) |
+| Fixed frozen syncs fetching the wrong commit | [#2776](https://github.com/vercel-labs/skills/pull/2776) |
+| Stopped unreadable lock files being overwritten | [#2779](https://github.com/vercel-labs/skills/pull/2779) |
+| Fixed false up to date reports on update | [#2792](https://github.com/vercel-labs/skills/pull/2792) |
 
 </div>
 
@@ -149,6 +153,7 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Fixed version inputs with a leading v | [#321](https://github.com/tailscale/github-action/pull/321) |
+| Fixed sign in parameters sent in POST bodies | [#205](https://github.com/tailscale/tsidp/pull/205) |
 
 </div>
 
@@ -163,6 +168,7 @@
 | Added typed sampling capability | [#752](https://github.com/dart-lang/ai/pull/752) |
 | Made URL elicitation ids optional | [#759](https://github.com/dart-lang/ai/pull/759) |
 | Fixed emoji length checks in tool arguments | [#748](https://github.com/dart-lang/ai/pull/748) |
+| Removed unused skill metadata code | [#783](https://github.com/dart-lang/ai/pull/783) |
 
 </div>
 
@@ -421,6 +427,7 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found emoji length checks miscounting | [#746](https://github.com/dart-lang/ai/issues/746) | [#748](https://github.com/dart-lang/ai/pull/748) |
+| Found a frontmatter bug left in unused code | [#771](https://github.com/dart-lang/ai/issues/771) | [#783](https://github.com/dart-lang/ai/pull/783) |
 
 </div>
 
@@ -433,5 +440,15 @@
 | Found hidden resources in project deletes | [#2454](https://github.com/canonical/lxd-ui/issues/2454) | [#2455](https://github.com/canonical/lxd-ui/pull/2455) |
 | Found broken ACL usage links | [#2451](https://github.com/canonical/lxd-ui/issues/2451) | [#2453](https://github.com/canonical/lxd-ui/pull/2453) |
 | Found misleading memory meter text | [#2450](https://github.com/canonical/lxd-ui/issues/2450) | [#2452](https://github.com/canonical/lxd-ui/pull/2452) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/vercel-labs"><img src="https://github.com/vercel-labs.png?size=40" width="24" height="24" align="absmiddle" alt="Vercel Labs"></a> Vercel Labs</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found corrupt lock files silently replaced | [#2777](https://github.com/vercel-labs/skills/issues/2777) | [#2779](https://github.com/vercel-labs/skills/pull/2779) |
 
 </div>
