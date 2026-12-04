@@ -78,6 +78,7 @@
 | Improved model choice advice | [#431](https://github.com/vercel/vercel-plugin/pull/431) |
 | Closed model streams when adapters stop reading early | [#1172](https://github.com/vercel/chat/pull/1172) |
 | Fixed run results failing on one timed out read | [#5684](https://github.com/vercel/workflow/pull/5684) |
+| Fixed runs stalling on unusual step failures | [#5127](https://github.com/vercel/workflow/pull/5127) |
 
 </div>
 
@@ -94,6 +95,9 @@
 | Made store tests independent of the network | [#427](https://github.com/canonical/inference-snaps/pull/427) |
 | Corrected the minimum NVIDIA driver docs | [#395](https://github.com/canonical/inference-snaps/pull/395) |
 | Corrected the minimum NVIDIA driver on main | [#425](https://github.com/canonical/inference-snaps/pull/425) |
+| Fixed confirmation prompts in scripted installs | [#438](https://github.com/canonical/inference-snaps/pull/438) |
+| Fixed replicator status for projects with a % | [#2473](https://github.com/canonical/lxd-ui/pull/2473) |
+| Fixed encoded project names in operations | [#2492](https://github.com/canonical/lxd-ui/pull/2492) |
 
 </div>
 
@@ -143,6 +147,8 @@
 | Fixed frozen syncs fetching the wrong commit | [#2776](https://github.com/vercel-labs/skills/pull/2776) |
 | Stopped unreadable lock files being overwritten | [#2779](https://github.com/vercel-labs/skills/pull/2779) |
 | Fixed false up to date reports on update | [#2792](https://github.com/vercel-labs/skills/pull/2792) |
+| Kept installed scripts executable | [#2741](https://github.com/vercel-labs/skills/pull/2741) |
+| Fixed symlink choice for global installs | [#2778](https://github.com/vercel-labs/skills/pull/2778) |
 
 </div>
 
@@ -169,6 +175,9 @@
 | Made URL elicitation ids optional | [#759](https://github.com/dart-lang/ai/pull/759) |
 | Fixed emoji length checks in tool arguments | [#748](https://github.com/dart-lang/ai/pull/748) |
 | Removed unused skill metadata code | [#783](https://github.com/dart-lang/ai/pull/783) |
+| Stopped unknown tool results passing as finished | [#760](https://github.com/dart-lang/ai/pull/760) |
+| Brought the MCP feature docs up to the latest spec | [#772](https://github.com/dart-lang/ai/pull/772) |
+| Made skills installable in Flutter apps | [#781](https://github.com/dart-lang/ai/pull/781) |
 
 </div>
 
@@ -182,6 +191,7 @@
 | Fixed replay of empty model replies | [#623](https://github.com/CopilotKit/aimock/pull/623) |
 | Fixed recording of embedding replies | [#624](https://github.com/CopilotKit/aimock/pull/624) |
 | Fixed matching of split image turns | [#643](https://github.com/CopilotKit/aimock/pull/643) |
+| Fixed matching of split image turns on Gemini Live | [#648](https://github.com/CopilotKit/aimock/pull/648) |
 
 </div>
 
@@ -194,6 +204,7 @@
 | Fixed duplicate findings after rule edits | [#378](https://github.com/microsoft/AI-Engineering-Coach/pull/378) |
 | Removed dead frontend code and dependencies | [#4418](https://github.com/microsoft/PyRIT/pull/4418) |
 | Added dead code checks for the frontend | [#4413](https://github.com/microsoft/PyRIT/pull/4413) |
+| Fixed stale media previews after link changes | [#4585](https://github.com/microsoft/PyRIT/pull/4585) |
 
 </div>
 
@@ -228,6 +239,7 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Fixed install with global git hooks | [#1064](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1064) |
+| Fixed turn counts in Linear and Jira comments | [#1082](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1082) |
 
 </div>
 
@@ -251,6 +263,16 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Fixed listener mocks in jest-expo | [#53298](https://github.com/expo/expo/pull/53298) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/strands-agents"><img src="https://github.com/strands-agents.png?size=40" width="24" height="24" align="absmiddle" alt="Strands Agents"></a> Strands Agents</h3>
+
+<div align="center">
+
+| Contribution | Merged PR |
+| --- | --- |
+| Retried Gemini overload errors in TypeScript | [#6077](https://github.com/strands-agents/harness-sdk/pull/6077) |
 
 </div>
 
@@ -440,6 +462,8 @@
 | Found hidden resources in project deletes | [#2454](https://github.com/canonical/lxd-ui/issues/2454) | [#2455](https://github.com/canonical/lxd-ui/pull/2455) |
 | Found broken ACL usage links | [#2451](https://github.com/canonical/lxd-ui/issues/2451) | [#2453](https://github.com/canonical/lxd-ui/pull/2453) |
 | Found misleading memory meter text | [#2450](https://github.com/canonical/lxd-ui/issues/2450) | [#2452](https://github.com/canonical/lxd-ui/pull/2452) |
+| Found replicator status missing running jobs | [#2465](https://github.com/canonical/lxd-ui/issues/2465) | [#2473](https://github.com/canonical/lxd-ui/pull/2473) |
+| Found encoded project names in operations | [#2472](https://github.com/canonical/lxd-ui/issues/2472) | [#2492](https://github.com/canonical/lxd-ui/pull/2492) |
 
 </div>
 
@@ -450,5 +474,15 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found corrupt lock files silently replaced | [#2777](https://github.com/vercel-labs/skills/issues/2777) | [#2779](https://github.com/vercel-labs/skills/pull/2779) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/CopilotKit"><img src="https://github.com/CopilotKit.png?size=40" width="24" height="24" align="absmiddle" alt="CopilotKit"></a> CopilotKit</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found split image turns missing fixtures | [#639](https://github.com/CopilotKit/aimock/issues/639) | [#643](https://github.com/CopilotKit/aimock/pull/643) |
 
 </div>
