@@ -1,5 +1,5 @@
 <p align="center">
-<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, and PR-Agent need help with today.</sub>
+<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, and PR-Agent need help with today.</sub>
 </p>
 
 <p align="center">
