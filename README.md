@@ -118,6 +118,7 @@
 | Fixed voice sessions under React StrictMode | [#1168](https://github.com/elevenlabs/packages/pull/1168) |
 | Fixed typing activity signals | [#1180](https://github.com/elevenlabs/packages/pull/1180) |
 | Fixed stray spaces after audio tags | [#1181](https://github.com/elevenlabs/packages/pull/1181) |
+| Fixed client tools sharing a name | [#1242](https://github.com/elevenlabs/packages/pull/1242) |
 
 </div>
 
@@ -191,6 +192,7 @@
 | Fixed valid integers rejected by fractional multipleOf | [#789](https://github.com/dart-lang/ai/pull/789) |
 | Returned invalid params errors for unknown prompts and tools | [#790](https://github.com/dart-lang/ai/pull/790) |
 | Stopped repeated builder factories in generated serializers | [#5288](https://github.com/dart-lang/build/pull/5288) |
+| Updated roots handling for the latest MCP spec | [#773](https://github.com/dart-lang/ai/pull/773) |
 
 </div>
 
@@ -205,6 +207,8 @@
 | Fixed recording of embedding replies | [#624](https://github.com/CopilotKit/aimock/pull/624) |
 | Fixed matching of split image turns | [#643](https://github.com/CopilotKit/aimock/pull/643) |
 | Fixed matching of split image turns on Gemini Live | [#648](https://github.com/CopilotKit/aimock/pull/648) |
+| Fixed the drop zone opening for text drags | [#8729](https://github.com/CopilotKit/CopilotKit/pull/8729) |
+| Kept WebMCP and Inspector out of mobile sidebars | [#8730](https://github.com/CopilotKit/CopilotKit/pull/8730) |
 
 </div>
 
@@ -408,6 +412,7 @@
 | Found stray spaces after audio tags | [#1179](https://github.com/elevenlabs/packages/issues/1179) | [#1181](https://github.com/elevenlabs/packages/pull/1181) |
 | Found the mic held after sessions end | [#1204](https://github.com/elevenlabs/packages/issues/1204) | [#1207](https://github.com/elevenlabs/packages/pull/1207) |
 | Found audio sessions left running after failed starts | [#1241](https://github.com/elevenlabs/packages/issues/1241) | [#1244](https://github.com/elevenlabs/packages/pull/1244) |
+| Found duplicate client tools always reporting success | [#1240](https://github.com/elevenlabs/packages/issues/1240) | [#1242](https://github.com/elevenlabs/packages/pull/1242) |
 
 </div>
 
@@ -535,6 +540,7 @@
 | Found split image turns missing fixtures | [#639](https://github.com/CopilotKit/aimock/issues/639) | [#643](https://github.com/CopilotKit/aimock/pull/643) |
 | Found stale fixture warnings never firing | [#647](https://github.com/CopilotKit/aimock/issues/647) | [#651](https://github.com/CopilotKit/aimock/pull/651) |
 | Found Cohere embeds ignoring the encoding type | [#673](https://github.com/CopilotKit/aimock/issues/673) | [#674](https://github.com/CopilotKit/aimock/pull/674) |
+| Found text drags swallowed by the drop overlay | [#8681](https://github.com/CopilotKit/CopilotKit/issues/8681) | [#8729](https://github.com/CopilotKit/CopilotKit/pull/8729) |
 
 </div>
 
