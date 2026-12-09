@@ -1,5 +1,5 @@
 <p align="center">
-<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, and PR-Agent need help with today.</sub>
+<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, Firebase, and PR-Agent need help with today.</sub>
 </p>
 
 <p align="center">
@@ -81,6 +81,9 @@
 | Fixed run results failing on one timed out read | [#5684](https://github.com/vercel/workflow/pull/5684) |
 | Fixed runs stalling on unusual step failures | [#5127](https://github.com/vercel/workflow/pull/5127) |
 | Kept block quote paragraphs apart on X and Twitch | [#1162](https://github.com/vercel/chat/pull/1162) |
+| Sped up step bundle builds | [#5644](https://github.com/vercel/workflow/pull/5644) |
+| Fixed runs stuck after late crash recovery | [#5877](https://github.com/vercel/workflow/pull/5877) |
+| Fixed SvelteKit type checks silently skipping files | [#5482](https://github.com/vercel/workflow/pull/5482) |
 
 </div>
 
@@ -286,6 +289,16 @@
 | --- | --- |
 | Retried Gemini overload errors in TypeScript | [#6077](https://github.com/strands-agents/harness-sdk/pull/6077) |
 | Kept model stream traces inside the chat span | [#6033](https://github.com/strands-agents/harness-sdk/pull/6033) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/firebase"><img src="https://github.com/firebase.png?size=40" width="24" height="24" align="absmiddle" alt="Firebase"></a> Firebase</h3>
+
+<div align="center">
+
+| Contribution | Merged PR |
+| --- | --- |
+| Fixed Realtime Database rules checks in MCP | [#11677](https://github.com/firebase/firebase-tools/pull/11677) |
 
 </div>
 
@@ -572,5 +585,15 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found Gemini output tokens undercounted | [#20923](https://github.com/langfuse/langfuse/issues/20923) | [#21154](https://github.com/langfuse/langfuse/pull/21154) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/firebase"><img src="https://github.com/firebase.png?size=40" width="24" height="24" align="absmiddle" alt="Firebase"></a> Firebase</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found MCP rules checks sending empty files | [#11674](https://github.com/firebase/firebase-tools/issues/11674) | [#11677](https://github.com/firebase/firebase-tools/pull/11677) |
 
 </div>
