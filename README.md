@@ -105,6 +105,7 @@
 | Fixed encoded project names in operations | [#2492](https://github.com/canonical/lxd-ui/pull/2492) |
 | Exited early when the fallback server is running | [#437](https://github.com/canonical/inference-snaps/pull/437) |
 | Reported empty metadata files clearly | [#2975](https://github.com/canonical/charmcraft/pull/2975) |
+| Kept piped answers across consecutive prompts | [#453](https://github.com/canonical/inference-snaps/pull/453) |
 
 </div>
 
@@ -119,6 +120,7 @@
 | Fixed typing activity signals | [#1180](https://github.com/elevenlabs/packages/pull/1180) |
 | Fixed stray spaces after audio tags | [#1181](https://github.com/elevenlabs/packages/pull/1181) |
 | Fixed client tools sharing a name | [#1242](https://github.com/elevenlabs/packages/pull/1242) |
+| Fixed audio tags written in any language | [#1186](https://github.com/elevenlabs/packages/pull/1186) |
 
 </div>
 
@@ -159,6 +161,8 @@
 | Fixed false up to date reports on update | [#2792](https://github.com/vercel-labs/skills/pull/2792) |
 | Kept installed scripts executable | [#2741](https://github.com/vercel-labs/skills/pull/2741) |
 | Fixed symlink choice for global installs | [#2778](https://github.com/vercel-labs/skills/pull/2778) |
+| Fixed clones under a caller's own Git setup | [#2986](https://github.com/vercel-labs/skills/pull/2986) |
+| Warned when repo privacy checks fail | [#3027](https://github.com/vercel-labs/skills/pull/3027) |
 
 </div>
 
@@ -193,6 +197,7 @@
 | Returned invalid params errors for unknown prompts and tools | [#790](https://github.com/dart-lang/ai/pull/790) |
 | Stopped repeated builder factories in generated serializers | [#5288](https://github.com/dart-lang/build/pull/5288) |
 | Updated roots handling for the latest MCP spec | [#773](https://github.com/dart-lang/ai/pull/773) |
+| Opened DartPad on the last sample used | [#4288](https://github.com/dart-lang/dart-pad/pull/4288) |
 
 </div>
 
@@ -209,6 +214,8 @@
 | Fixed matching of split image turns on Gemini Live | [#648](https://github.com/CopilotKit/aimock/pull/648) |
 | Fixed the drop zone opening for text drags | [#8729](https://github.com/CopilotKit/CopilotKit/pull/8729) |
 | Kept WebMCP and Inspector out of mobile sidebars | [#8730](https://github.com/CopilotKit/CopilotKit/pull/8730) |
+| Matched system prompts on Gemini Live | [#672](https://github.com/CopilotKit/aimock/pull/672) |
+| Restored input tokens in streamed Claude usage | [#691](https://github.com/CopilotKit/aimock/pull/691) |
 
 </div>
 
@@ -293,6 +300,7 @@
 | --- | --- |
 | Retried Gemini overload errors in TypeScript | [#6077](https://github.com/strands-agents/harness-sdk/pull/6077) |
 | Kept model stream traces inside the chat span | [#6033](https://github.com/strands-agents/harness-sdk/pull/6033) |
+| Kept integer tools working under strict tools | [#6151](https://github.com/strands-agents/harness-sdk/pull/6151) |
 
 </div>
 
@@ -377,6 +385,7 @@
 | --- | --- | --- |
 | Found Gemini overload errors not retried | [#5916](https://github.com/strands-agents/harness-sdk/issues/5916) | [#5947](https://github.com/strands-agents/harness-sdk/pull/5947) |
 | Found audio parts returned as video | [#6115](https://github.com/strands-agents/harness-sdk/issues/6115) | [#6163](https://github.com/strands-agents/harness-sdk/pull/6163) |
+| Found strict tools rejecting zod integers | [#6150](https://github.com/strands-agents/harness-sdk/issues/6150) | [#6151](https://github.com/strands-agents/harness-sdk/pull/6151) |
 
 </div>
 
@@ -413,6 +422,7 @@
 | Found the mic held after sessions end | [#1204](https://github.com/elevenlabs/packages/issues/1204) | [#1207](https://github.com/elevenlabs/packages/pull/1207) |
 | Found audio sessions left running after failed starts | [#1241](https://github.com/elevenlabs/packages/issues/1241) | [#1244](https://github.com/elevenlabs/packages/pull/1244) |
 | Found duplicate client tools always reporting success | [#1240](https://github.com/elevenlabs/packages/issues/1240) | [#1242](https://github.com/elevenlabs/packages/pull/1242) |
+| Found non English audio tags shown raw | [#1185](https://github.com/elevenlabs/packages/issues/1185) | [#1186](https://github.com/elevenlabs/packages/pull/1186) |
 
 </div>
 
@@ -517,6 +527,7 @@
 | Found misleading memory meter text | [#2450](https://github.com/canonical/lxd-ui/issues/2450) | [#2452](https://github.com/canonical/lxd-ui/pull/2452) |
 | Found replicator status missing running jobs | [#2465](https://github.com/canonical/lxd-ui/issues/2465) | [#2473](https://github.com/canonical/lxd-ui/pull/2473) |
 | Found encoded project names in operations | [#2472](https://github.com/canonical/lxd-ui/issues/2472) | [#2492](https://github.com/canonical/lxd-ui/pull/2492) |
+| Found piped answers dropped on second prompts | [#440](https://github.com/canonical/inference-snaps/issues/440) | [#453](https://github.com/canonical/inference-snaps/pull/453) |
 
 </div>
 
