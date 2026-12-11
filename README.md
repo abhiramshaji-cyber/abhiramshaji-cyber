@@ -1,5 +1,5 @@
 <p align="center">
-<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, Firebase, and PR-Agent need help with today.</sub>
+<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, Firebase, Kubernetes, and PR-Agent need help with today.</sub>
 </p>
 
 <p align="center">
@@ -58,6 +58,7 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Fixed workflow session history corruption | [#1169](https://github.com/google/adk-js/pull/1169) |
+| Tested skills named like prototype members | [#1272](https://github.com/google/adk-js/pull/1272) |
 
 </div>
 
@@ -84,6 +85,7 @@
 | Sped up step bundle builds | [#5644](https://github.com/vercel/workflow/pull/5644) |
 | Fixed runs stuck after late crash recovery | [#5877](https://github.com/vercel/workflow/pull/5877) |
 | Fixed SvelteKit type checks silently skipping files | [#5482](https://github.com/vercel/workflow/pull/5482) |
+| Bundled the package version a dependency needs | [#5124](https://github.com/vercel/workflow/pull/5124) |
 
 </div>
 
@@ -198,6 +200,9 @@
 | Stopped repeated builder factories in generated serializers | [#5288](https://github.com/dart-lang/build/pull/5288) |
 | Updated roots handling for the latest MCP spec | [#773](https://github.com/dart-lang/ai/pull/773) |
 | Opened DartPad on the last sample used | [#4288](https://github.com/dart-lang/dart-pad/pull/4288) |
+| Started bundled samples at Dart 3.14 | [#4308](https://github.com/dart-lang/dart-pad/pull/4308) |
+| Returned invalid params for unknown log levels | [#809](https://github.com/dart-lang/ai/pull/809) |
+| Added cancellation for outgoing MCP requests | [#774](https://github.com/dart-lang/ai/pull/774) |
 
 </div>
 
@@ -311,6 +316,17 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Fixed Realtime Database rules checks in MCP | [#11677](https://github.com/firebase/firebase-tools/pull/11677) |
+| Fixed Bun function deploys on Windows | [#11387](https://github.com/firebase/firebase-tools/pull/11387) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/kubernetes-client"><img src="https://github.com/kubernetes-client.png?size=40" width="24" height="24" align="absmiddle" alt="Kubernetes"></a> Kubernetes</h3>
+
+<div align="center">
+
+| Contribution | Merged PR |
+| --- | --- |
+| Kept server reasons in pod log errors | [#3193](https://github.com/kubernetes-client/javascript/pull/3193) |
 
 </div>
 
@@ -487,6 +503,7 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found null headers sent as text | [#1229](https://github.com/google/adk-js/issues/1229) | [#1241](https://github.com/google/adk-js/pull/1241) |
+| Found prototype names breaking skill sessions | [#1270](https://github.com/google/adk-js/issues/1270) | [#1272](https://github.com/google/adk-js/pull/1272) |
 
 </div>
 
@@ -513,6 +530,7 @@
 | Found valid integers rejected by fractional multipleOf | [#777](https://github.com/dart-lang/ai/issues/777) | [#789](https://github.com/dart-lang/ai/pull/789) |
 | Found wrong error codes for unknown prompts | [#785](https://github.com/dart-lang/ai/issues/785) | [#790](https://github.com/dart-lang/ai/pull/790) |
 | Found repeated builder factories in serializers | [#5287](https://github.com/dart-lang/build/issues/5287) | [#5288](https://github.com/dart-lang/build/pull/5288) |
+| Found wrong error codes for unknown log levels | [#806](https://github.com/dart-lang/ai/issues/806) | [#809](https://github.com/dart-lang/ai/pull/809) |
 
 </div>
 
@@ -612,5 +630,15 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found MCP rules checks sending empty files | [#11674](https://github.com/firebase/firebase-tools/issues/11674) | [#11677](https://github.com/firebase/firebase-tools/pull/11677) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/kubernetes-client"><img src="https://github.com/kubernetes-client.png?size=40" width="24" height="24" align="absmiddle" alt="Kubernetes"></a> Kubernetes</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found pod log errors dropping server reasons | [#3188](https://github.com/kubernetes-client/javascript/issues/3188) | [#3193](https://github.com/kubernetes-client/javascript/pull/3193) |
 
 </div>
