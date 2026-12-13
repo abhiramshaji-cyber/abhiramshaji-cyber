@@ -1,5 +1,5 @@
 <p align="center">
-<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, Firebase, Kubernetes, and PR-Agent need help with today.</sub>
+<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, Firebase, Kubernetes, PostHog, and PR-Agent need help with today.</sub>
 </p>
 
 <p align="center">
@@ -86,6 +86,11 @@
 | Fixed runs stuck after late crash recovery | [#5877](https://github.com/vercel/workflow/pull/5877) |
 | Fixed SvelteKit type checks silently skipping files | [#5482](https://github.com/vercel/workflow/pull/5482) |
 | Bundled the package version a dependency needs | [#5124](https://github.com/vercel/workflow/pull/5124) |
+| Stopped rebuilding once per deleted file | [#5125](https://github.com/vercel/workflow/pull/5125) |
+| Cut stream reads to one per batch | [#5126](https://github.com/vercel/workflow/pull/5126) |
+| Removed leftover public manifests from earlier builds | [#5585](https://github.com/vercel/workflow/pull/5585) |
+| Skipped loading payloads for dropped stream chunks | [#5645](https://github.com/vercel/workflow/pull/5645) |
+| Fixed step stack traces in local dev | [#5879](https://github.com/vercel/workflow/pull/5879) |
 
 </div>
 
@@ -270,6 +275,7 @@
 | --- | --- |
 | Fixed install with global git hooks | [#1064](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1064) |
 | Fixed turn counts in Linear and Jira comments | [#1082](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1082) |
+| Rejected oversized AgentCore attachments on attach | [#1923](https://github.com/aws-samples/generative-ai-use-cases/pull/1923) |
 
 </div>
 
@@ -327,6 +333,16 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Kept server reasons in pod log errors | [#3193](https://github.com/kubernetes-client/javascript/pull/3193) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/PostHog"><img src="https://github.com/PostHog.png?size=40" width="24" height="24" align="absmiddle" alt="PostHog"></a> PostHog</h3>
+
+<div align="center">
+
+| Contribution | Merged PR |
+| --- | --- |
+| Fixed shutdown dropping pending MCP captures | [#6173](https://github.com/PostHog/posthog-js/pull/6173) |
 
 </div>
 
@@ -473,6 +489,7 @@
 | Found cached tokens billed twice | [#5893](https://github.com/PostHog/posthog-js/issues/5893) | [#5900](https://github.com/PostHog/posthog-js/pull/5900) |
 | Found Gemini image output parts dropped | [#5897](https://github.com/PostHog/posthog-js/issues/5897) | [#5898](https://github.com/PostHog/posthog-js/pull/5898) |
 | Found LangChain dropping Anthropic thinking tokens | [#6088](https://github.com/PostHog/posthog-js/issues/6088) | [#6090](https://github.com/PostHog/posthog-js/pull/6090) |
+| Found shutdown dropping captures in async beforeSend | [#6164](https://github.com/PostHog/posthog-js/issues/6164) | [#6173](https://github.com/PostHog/posthog-js/pull/6173) |
 
 </div>
 
@@ -640,5 +657,15 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found pod log errors dropping server reasons | [#3188](https://github.com/kubernetes-client/javascript/issues/3188) | [#3193](https://github.com/kubernetes-client/javascript/pull/3193) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/aws-samples"><img src="https://github.com/aws-samples.png?size=40" width="24" height="24" align="absmiddle" alt="AWS Samples"></a> AWS Samples</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found AgentCore chats accepting files Bedrock rejects | [#1922](https://github.com/aws-samples/generative-ai-use-cases/issues/1922) | [#1923](https://github.com/aws-samples/generative-ai-use-cases/pull/1923) |
 
 </div>
