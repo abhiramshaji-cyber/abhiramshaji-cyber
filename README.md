@@ -91,6 +91,8 @@
 | Removed leftover public manifests from earlier builds | [#5585](https://github.com/vercel/workflow/pull/5585) |
 | Skipped loading payloads for dropped stream chunks | [#5645](https://github.com/vercel/workflow/pull/5645) |
 | Fixed step stack traces in local dev | [#5879](https://github.com/vercel/workflow/pull/5879) |
+| Matched step error frames by source line | [#6093](https://github.com/vercel/workflow/pull/6093) |
+| Fixed Bun world close leaving database open | [#6094](https://github.com/vercel/workflow/pull/6094) |
 
 </div>
 
@@ -113,6 +115,7 @@
 | Exited early when the fallback server is running | [#437](https://github.com/canonical/inference-snaps/pull/437) |
 | Reported empty metadata files clearly | [#2975](https://github.com/canonical/charmcraft/pull/2975) |
 | Kept piped answers across consecutive prompts | [#453](https://github.com/canonical/inference-snaps/pull/453) |
+| Kept every alias of registry images | [#2499](https://github.com/canonical/lxd-ui/pull/2499) |
 
 </div>
 
@@ -128,6 +131,7 @@
 | Fixed stray spaces after audio tags | [#1181](https://github.com/elevenlabs/packages/pull/1181) |
 | Fixed client tools sharing a name | [#1242](https://github.com/elevenlabs/packages/pull/1242) |
 | Fixed audio tags written in any language | [#1186](https://github.com/elevenlabs/packages/pull/1186) |
+| Moved audio tag splitting into the client | [#1193](https://github.com/elevenlabs/packages/pull/1193) |
 
 </div>
 
@@ -138,6 +142,11 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Stopped plugin tools registering on every call | [#6956](https://github.com/genkit-ai/genkit/pull/6956) |
+| Kept primitive items in array output | [#6920](https://github.com/genkit-ai/genkit/pull/6920) |
+| Fixed Anthropic system prompts joined with commas | [#7214](https://github.com/genkit-ai/genkit/pull/7214) |
+| Kept model stage in registered metadata | [#7224](https://github.com/genkit-ai/genkit/pull/7224) |
+| Kept zero config values in requests | [#7435](https://github.com/genkit-ai/genkit/pull/7435) |
+| Sent tool descriptions to OpenAI compatible models | [#7587](https://github.com/genkit-ai/genkit/pull/7587) |
 
 </div>
 
@@ -153,6 +162,11 @@
 | Kept the practices gate shut until every item is a rule | [#4051](https://github.com/awslabs/aidlc-workflows/pull/4051) |
 | Bound local agent and MCP servers to loopback | [#1394](https://github.com/awslabs/nx-plugin-for-aws/pull/1394) |
 | Moved existing local servers to loopback | [#1397](https://github.com/awslabs/nx-plugin-for-aws/pull/1397) |
+| Kept audits of finished work untouched | [#4344](https://github.com/awslabs/aidlc-workflows/pull/4344) |
+| Fixed park help parking nothing | [#4345](https://github.com/awslabs/aidlc-workflows/pull/4345) |
+| Fixed late linked repos counted as unreviewed | [#4372](https://github.com/awslabs/aidlc-workflows/pull/4372) |
+| Fixed traceability misreading suffixed requirement IDs | [#4398](https://github.com/awslabs/aidlc-workflows/pull/4398) |
+| Fixed comments opening quotes in audit guard | [#4401](https://github.com/awslabs/aidlc-workflows/pull/4401) |
 
 </div>
 
@@ -170,6 +184,7 @@
 | Fixed symlink choice for global installs | [#2778](https://github.com/vercel-labs/skills/pull/2778) |
 | Fixed clones under a caller's own Git setup | [#2986](https://github.com/vercel-labs/skills/pull/2986) |
 | Warned when repo privacy checks fail | [#3027](https://github.com/vercel-labs/skills/pull/3027) |
+| Exited 1 when global sources fail | [#3047](https://github.com/vercel-labs/skills/pull/3047) |
 
 </div>
 
@@ -290,6 +305,7 @@
 | Fixed the StackAdapt video example | [#6876](https://github.com/prebid/prebid.github.io/pull/6876) |
 | Fixed the Equativ video example | [#6976](https://github.com/prebid/prebid.github.io/pull/6976) |
 | Kept JSON escapes in PubMatic native ads | [#16415](https://github.com/prebid/Prebid.js/pull/16415) |
+| Requested Brave floors in the bid currency | [#16511](https://github.com/prebid/Prebid.js/pull/16511) |
 
 </div>
 
@@ -333,6 +349,7 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Kept server reasons in pod log errors | [#3193](https://github.com/kubernetes-client/javascript/pull/3193) |
+| Passed V1Status through for every error | [#3194](https://github.com/kubernetes-client/javascript/pull/3194) |
 
 </div>
 
@@ -343,6 +360,7 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Fixed shutdown dropping pending MCP captures | [#6173](https://github.com/PostHog/posthog-js/pull/6173) |
+| Captured source parts in Vercel streams | [#6165](https://github.com/PostHog/posthog-js/pull/6165) |
 
 </div>
 
@@ -490,6 +508,7 @@
 | Found Gemini image output parts dropped | [#5897](https://github.com/PostHog/posthog-js/issues/5897) | [#5898](https://github.com/PostHog/posthog-js/pull/5898) |
 | Found LangChain dropping Anthropic thinking tokens | [#6088](https://github.com/PostHog/posthog-js/issues/6088) | [#6090](https://github.com/PostHog/posthog-js/pull/6090) |
 | Found shutdown dropping captures in async beforeSend | [#6164](https://github.com/PostHog/posthog-js/issues/6164) | [#6173](https://github.com/PostHog/posthog-js/pull/6173) |
+| Found streams dropping source parts | [#6163](https://github.com/PostHog/posthog-js/issues/6163) | [#6165](https://github.com/PostHog/posthog-js/pull/6165) |
 
 </div>
 
@@ -667,5 +686,17 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found AgentCore chats accepting files Bedrock rejects | [#1922](https://github.com/aws-samples/generative-ai-use-cases/issues/1922) | [#1923](https://github.com/aws-samples/generative-ai-use-cases/pull/1923) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/genkit-ai"><img src="https://github.com/genkit-ai.png?size=40" width="24" height="24" align="absmiddle" alt="Google Genkit"></a> Google Genkit</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found Anthropic system prompts joined with commas | [#7167](https://github.com/genkit-ai/genkit/issues/7167) | [#7214](https://github.com/genkit-ai/genkit/pull/7214) |
+| Found zero sampling values dropped from requests | [#7380](https://github.com/genkit-ai/genkit/issues/7380) | [#7435](https://github.com/genkit-ai/genkit/pull/7435) |
+| Found tool descriptions never sent to OpenAI models | [#7583](https://github.com/genkit-ai/genkit/issues/7583) | [#7587](https://github.com/genkit-ai/genkit/pull/7587) |
 
 </div>
