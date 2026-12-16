@@ -1,5 +1,5 @@
 <p align="center">
-<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, Firebase, Kubernetes, PostHog, and PR-Agent need help with today.</sub>
+<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, Firebase, Kubernetes, PostHog, PR-Agent, and 2FastLabs need help with today.</sub>
 </p>
 
 <p align="center">
@@ -116,6 +116,8 @@
 | Reported empty metadata files clearly | [#2975](https://github.com/canonical/charmcraft/pull/2975) |
 | Kept piped answers across consecutive prompts | [#453](https://github.com/canonical/inference-snaps/pull/453) |
 | Kept every alias of registry images | [#2499](https://github.com/canonical/lxd-ui/pull/2499) |
+| Gave each table pagination unique ids | [#1480](https://github.com/canonical/react-components/pull/1480) |
+| Bracketed IPv6 addresses before ports | [#2528](https://github.com/canonical/lxd-ui/pull/2528) |
 
 </div>
 
@@ -364,6 +366,16 @@
 
 </div>
 
+<h3 align="center"><a href="https://github.com/2FastLabs"><img src="https://github.com/2FastLabs.png?size=40" width="24" height="24" align="absmiddle" alt="2FastLabs"></a> 2FastLabs</h3>
+
+<div align="center">
+
+| Contribution | Merged PR |
+| --- | --- |
+| Returned Python tool errors to the model | [#720](https://github.com/2FastLabs/agent-squad/pull/720) |
+
+</div>
+
 <br>
 <br>
 <br>
@@ -582,6 +594,8 @@
 | Found replicator status missing running jobs | [#2465](https://github.com/canonical/lxd-ui/issues/2465) | [#2473](https://github.com/canonical/lxd-ui/pull/2473) |
 | Found encoded project names in operations | [#2472](https://github.com/canonical/lxd-ui/issues/2472) | [#2492](https://github.com/canonical/lxd-ui/pull/2492) |
 | Found piped answers dropped on second prompts | [#440](https://github.com/canonical/inference-snaps/issues/440) | [#453](https://github.com/canonical/inference-snaps/pull/453) |
+| Found pagination ids colliding across tables | [#1477](https://github.com/canonical/react-components/issues/1477) | [#1480](https://github.com/canonical/react-components/pull/1480) |
+| Found IPv6 targets shown without brackets | [#2498](https://github.com/canonical/lxd-ui/issues/2498) | [#2528](https://github.com/canonical/lxd-ui/pull/2528) |
 
 </div>
 
