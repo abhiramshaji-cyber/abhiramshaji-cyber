@@ -118,6 +118,8 @@
 | Kept every alias of registry images | [#2499](https://github.com/canonical/lxd-ui/pull/2499) |
 | Gave each table pagination unique ids | [#1480](https://github.com/canonical/react-components/pull/1480) |
 | Bracketed IPv6 addresses before ports | [#2528](https://github.com/canonical/lxd-ui/pull/2528) |
+| Cleared remembered duplicate names after changes | [#2529](https://github.com/canonical/lxd-ui/pull/2529) |
+| Showed creating status for escaped pool names | [#2533](https://github.com/canonical/lxd-ui/pull/2533) |
 
 </div>
 
@@ -308,6 +310,7 @@
 | Fixed the Equativ video example | [#6976](https://github.com/prebid/prebid.github.io/pull/6976) |
 | Kept JSON escapes in PubMatic native ads | [#16415](https://github.com/prebid/Prebid.js/pull/16415) |
 | Requested Brave floors in the bid currency | [#16511](https://github.com/prebid/Prebid.js/pull/16511) |
+| Passed fetched mobkoi IDs to bids | [#16597](https://github.com/prebid/Prebid.js/pull/16597) |
 
 </div>
 
@@ -596,6 +599,8 @@
 | Found piped answers dropped on second prompts | [#440](https://github.com/canonical/inference-snaps/issues/440) | [#453](https://github.com/canonical/inference-snaps/pull/453) |
 | Found pagination ids colliding across tables | [#1477](https://github.com/canonical/react-components/issues/1477) | [#1480](https://github.com/canonical/react-components/pull/1480) |
 | Found IPv6 targets shown without brackets | [#2498](https://github.com/canonical/lxd-ui/issues/2498) | [#2528](https://github.com/canonical/lxd-ui/pull/2528) |
+| Found deleted names still marked as existing | [#2500](https://github.com/canonical/lxd-ui/issues/2500) | [#2529](https://github.com/canonical/lxd-ui/pull/2529) |
+| Found creating status missing for escaped pools | [#2510](https://github.com/canonical/lxd-ui/issues/2510) | [#2533](https://github.com/canonical/lxd-ui/pull/2533) |
 
 </div>
 
