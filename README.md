@@ -587,6 +587,7 @@
 | Found null headers sent as text | [#1229](https://github.com/google/adk-js/issues/1229) | [#1241](https://github.com/google/adk-js/pull/1241) |
 | Found prototype names breaking skill sessions | [#1270](https://github.com/google/adk-js/issues/1270) | [#1272](https://github.com/google/adk-js/pull/1272) |
 | Found script tool failing on non Error rejections | [#1527](https://github.com/google/adk-js/issues/1527) | [#1528](https://github.com/google/adk-js/pull/1528) |
+| Found credentials sent to opted out operations | [#1316](https://github.com/google/adk-js/issues/1316) | [#1317](https://github.com/google/adk-js/pull/1317) |
 
 </div>
 
@@ -803,5 +804,15 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found wait and video tools missing open pages | [#44869](https://github.com/microsoft/playwright/issues/44869) | [#44874](https://github.com/microsoft/playwright/pull/44874) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/apple"><img src="https://github.com/apple.png?size=40" width="24" height="24" align="absmiddle" alt="Apple"></a> Apple</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found log follow exiting on empty logs | [#2492](https://github.com/apple/container/issues/2492) | [#2511](https://github.com/apple/container/pull/2511) |
 
 </div>
