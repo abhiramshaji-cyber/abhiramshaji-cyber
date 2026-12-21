@@ -136,6 +136,7 @@
 | Fixed client tools sharing a name | [#1242](https://github.com/elevenlabs/packages/pull/1242) |
 | Fixed audio tags written in any language | [#1186](https://github.com/elevenlabs/packages/pull/1186) |
 | Moved audio tag splitting into the client | [#1193](https://github.com/elevenlabs/packages/pull/1193) |
+| Closed calls even when audio cleanup fails | [#1254](https://github.com/elevenlabs/packages/pull/1254) |
 
 </div>
 
@@ -245,6 +246,7 @@
 | Kept WebMCP and Inspector out of mobile sidebars | [#8730](https://github.com/CopilotKit/CopilotKit/pull/8730) |
 | Matched system prompts on Gemini Live | [#672](https://github.com/CopilotKit/aimock/pull/672) |
 | Restored input tokens in streamed Claude usage | [#691](https://github.com/CopilotKit/aimock/pull/691) |
+| Allowed deferred tools after signed thinking | [#770](https://github.com/CopilotKit/aimock/pull/770) |
 
 </div>
 
@@ -295,6 +297,7 @@
 | Fixed install with global git hooks | [#1064](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1064) |
 | Fixed turn counts in Linear and Jira comments | [#1082](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1082) |
 | Rejected oversized AgentCore attachments on attach | [#1923](https://github.com/aws-samples/generative-ai-use-cases/pull/1923) |
+| Fixed trace uploads for ECS tasks | [#1140](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1140) |
 
 </div>
 
@@ -311,6 +314,8 @@
 | Kept JSON escapes in PubMatic native ads | [#16415](https://github.com/prebid/Prebid.js/pull/16415) |
 | Requested Brave floors in the bid currency | [#16511](https://github.com/prebid/Prebid.js/pull/16511) |
 | Passed fetched mobkoi IDs to bids | [#16597](https://github.com/prebid/Prebid.js/pull/16597) |
+| Closed mobkoi ID requests that never answer | [#16599](https://github.com/prebid/Prebid.js/pull/16599) |
+| Stopped waiting on failed ceeId and tncId requests | [#16596](https://github.com/prebid/Prebid.js/pull/16596) |
 
 </div>
 
@@ -344,6 +349,7 @@
 | --- | --- |
 | Fixed Realtime Database rules checks in MCP | [#11677](https://github.com/firebase/firebase-tools/pull/11677) |
 | Fixed Bun function deploys on Windows | [#11387](https://github.com/firebase/firebase-tools/pull/11387) |
+| Fixed the CLI version check in VS Code | [#11385](https://github.com/firebase/firebase-tools/pull/11385) |
 
 </div>
 
@@ -355,6 +361,7 @@
 | --- | --- |
 | Kept server reasons in pod log errors | [#3193](https://github.com/kubernetes-client/javascript/pull/3193) |
 | Passed V1Status through for every error | [#3194](https://github.com/kubernetes-client/javascript/pull/3194) |
+| Backported the upcoming node count fix to 1.36 | [#10818](https://github.com/kubernetes/autoscaler/pull/10818) |
 
 </div>
 
@@ -415,6 +422,8 @@
 | --- | --- | --- |
 | Found failed Deep Scan writes on Windows | [#2661](https://github.com/openai/codex-security/issues/2661) | [#2662](https://github.com/openai/codex-security/pull/2662) |
 | Found span batches lost on one bad span | [#2383](https://github.com/openai/openai-agents-js/issues/2383) | [#2670](https://github.com/openai/openai-agents-js/pull/2670) |
+| Found malformed Trivy and Endor links kept | [#3608](https://github.com/openai/codex-security/issues/3608) | [#3639](https://github.com/openai/codex-security/pull/3639) |
+| Found hosted MCP call names and errors dropped | [#3035](https://github.com/openai/openai-agents-js/issues/3035) | [#3063](https://github.com/openai/openai-agents-js/pull/3063) |
 
 </div>
 
@@ -439,6 +448,11 @@
 | Found filter keys dropped next to $and and $or | [#31593](https://github.com/mastra-ai/mastra/issues/31593) | [#31598](https://github.com/mastra-ai/mastra/pull/31598) |
 | Found PgVector filters matching the wrong JSON types | [#31809](https://github.com/mastra-ai/mastra/issues/31809) | [#31849](https://github.com/mastra-ai/mastra/pull/31849) |
 | Found default indexes skipped for long schema names | [#32650](https://github.com/mastra-ai/mastra/issues/32650) | [#32653](https://github.com/mastra-ai/mastra/pull/32653) |
+| Found types resolving to any under NodeNext | [#33178](https://github.com/mastra-ai/mastra/issues/33178) | [#33234](https://github.com/mastra-ai/mastra/pull/33234) |
+| Found Cloudflare voice ignoring its listening model | [#33074](https://github.com/mastra-ai/mastra/issues/33074) | [#33209](https://github.com/mastra-ai/mastra/pull/33209) |
+| Found Oracle filters ignoring stored JSON types | [#32652](https://github.com/mastra-ai/mastra/issues/32652) | [#33353](https://github.com/mastra-ai/mastra/pull/33353) |
+| Found nested code fences splitting markdown chunks | [#33894](https://github.com/mastra-ai/mastra/issues/33894) | [#34042](https://github.com/mastra-ai/mastra/pull/34042) |
+| Found zero keyword scores for Japanese and Chinese | [#33895](https://github.com/mastra-ai/mastra/issues/33895) | [#34036](https://github.com/mastra-ai/mastra/pull/34036) |
 
 </div>
 
@@ -451,6 +465,7 @@
 | Found Gemini overload errors not retried | [#5916](https://github.com/strands-agents/harness-sdk/issues/5916) | [#5947](https://github.com/strands-agents/harness-sdk/pull/5947) |
 | Found audio parts returned as video | [#6115](https://github.com/strands-agents/harness-sdk/issues/6115) | [#6163](https://github.com/strands-agents/harness-sdk/pull/6163) |
 | Found strict tools rejecting zod integers | [#6150](https://github.com/strands-agents/harness-sdk/issues/6150) | [#6151](https://github.com/strands-agents/harness-sdk/pull/6151) |
+| Found Gemini tool results sharing a user turn | [#6863](https://github.com/strands-agents/harness-sdk/issues/6863) | [#6881](https://github.com/strands-agents/harness-sdk/pull/6881) |
 
 </div>
 
@@ -461,6 +476,7 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found corrupted binary tool responses | [#400](https://github.com/cloudflare/mcp/issues/400) | [#408](https://github.com/cloudflare/mcp/pull/408) |
+| Found namespace picker stopping at 20 entries | [#17187](https://github.com/cloudflare/workers-sdk/issues/17187) | [#17499](https://github.com/cloudflare/workers-sdk/pull/17499) |
 
 </div>
 
@@ -488,6 +504,7 @@
 | Found audio sessions left running after failed starts | [#1241](https://github.com/elevenlabs/packages/issues/1241) | [#1244](https://github.com/elevenlabs/packages/pull/1244) |
 | Found duplicate client tools always reporting success | [#1240](https://github.com/elevenlabs/packages/issues/1240) | [#1242](https://github.com/elevenlabs/packages/pull/1242) |
 | Found non English audio tags shown raw | [#1185](https://github.com/elevenlabs/packages/issues/1185) | [#1186](https://github.com/elevenlabs/packages/pull/1186) |
+| Found session errors crashing the Node process | [#504](https://github.com/elevenlabs/elevenlabs-js/issues/504) | [#518](https://github.com/elevenlabs/elevenlabs-js/pull/518) |
 
 </div>
 
@@ -508,6 +525,12 @@
 | Found prompt refusals ending whole sessions | [#6550](https://github.com/vercel/eve/issues/6550) | [#7119](https://github.com/vercel/eve/pull/7119) |
 | Found block quote paragraphs joined together | [#1161](https://github.com/vercel/chat/issues/1161) | [#1162](https://github.com/vercel/chat/pull/1162) |
 | Found Instagram messages losing link URLs | [#1217](https://github.com/vercel/chat/issues/1217) | [#1225](https://github.com/vercel/chat/pull/1225) |
+| Found markdown option changes ignored on rerender | [#813](https://github.com/vercel/streamdown/issues/813) | [#820](https://github.com/vercel/streamdown/pull/820) |
+| Found stray closers after links with nested parentheses | [#818](https://github.com/vercel/streamdown/issues/818) | [#823](https://github.com/vercel/streamdown/pull/823) |
+| Found quoted or code mentions triggering GitHub bots | [#1177](https://github.com/vercel/chat/issues/1177) | [#1296](https://github.com/vercel/chat/pull/1296) |
+| Found X adapter memory growing without bound | [#1247](https://github.com/vercel/chat/issues/1247) | [#1293](https://github.com/vercel/chat/pull/1293) |
+| Found Telegram plain text retries losing link URLs | [#1232](https://github.com/vercel/chat/issues/1232) | [#1306](https://github.com/vercel/chat/pull/1306) |
+| Found Azure image detail settings silently dropped | [#26453](https://github.com/vercel/ai/issues/26453) | [#26478](https://github.com/vercel/ai/pull/26478) |
 
 </div>
 
@@ -524,6 +547,12 @@
 | Found LangChain dropping Anthropic thinking tokens | [#6088](https://github.com/PostHog/posthog-js/issues/6088) | [#6090](https://github.com/PostHog/posthog-js/pull/6090) |
 | Found shutdown dropping captures in async beforeSend | [#6164](https://github.com/PostHog/posthog-js/issues/6164) | [#6173](https://github.com/PostHog/posthog-js/pull/6173) |
 | Found streams dropping source parts | [#6163](https://github.com/PostHog/posthog-js/issues/6163) | [#6165](https://github.com/PostHog/posthog-js/pull/6165) |
+| Found Gemini first token times including all thinking | [#6131](https://github.com/PostHog/posthog-js/issues/6131) | [#6136](https://github.com/PostHog/posthog-js/pull/6136) |
+| Found Gemini Interactions thought summaries dropped | [#6137](https://github.com/PostHog/posthog-js/issues/6137) | [#6139](https://github.com/PostHog/posthog-js/pull/6139) |
+| Found OpenRouter Claude cached tokens billed twice | [#6180](https://github.com/PostHog/posthog-js/issues/6180) | [#6184](https://github.com/PostHog/posthog-js/pull/6184) |
+| Found redacted thinking captured as answer text | [#6179](https://github.com/PostHog/posthog-js/issues/6179) | [#6185](https://github.com/PostHog/posthog-js/pull/6185) |
+| Found LangChain streams missing first token times | [#6181](https://github.com/PostHog/posthog-js/issues/6181) | [#6186](https://github.com/PostHog/posthog-js/pull/6186) |
+| Found ADK streams missing first token times | [#6274](https://github.com/PostHog/posthog-js/issues/6274) | [#6275](https://github.com/PostHog/posthog-js/pull/6275) |
 
 </div>
 
@@ -534,6 +563,8 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found missing constraints for read only roles | [#1113](https://github.com/neondatabase/neon-pkgs/issues/1113) | [#1139](https://github.com/neondatabase/neon-pkgs/pull/1139) |
+| Found slow queries listed from other databases | [#1211](https://github.com/neondatabase/neon-pkgs/issues/1211) | [#1534](https://github.com/neondatabase/neon-pkgs/pull/1534) |
+| Found partitioned tables showing no indexes | [#1308](https://github.com/neondatabase/neon-pkgs/issues/1308) | [#1553](https://github.com/neondatabase/neon-pkgs/pull/1553) |
 
 </div>
 
@@ -555,6 +586,7 @@
 | --- | --- | --- |
 | Found null headers sent as text | [#1229](https://github.com/google/adk-js/issues/1229) | [#1241](https://github.com/google/adk-js/pull/1241) |
 | Found prototype names breaking skill sessions | [#1270](https://github.com/google/adk-js/issues/1270) | [#1272](https://github.com/google/adk-js/pull/1272) |
+| Found script tool failing on non Error rejections | [#1527](https://github.com/google/adk-js/issues/1527) | [#1528](https://github.com/google/adk-js/pull/1528) |
 
 </div>
 
@@ -612,6 +644,9 @@
 | --- | --- | --- |
 | Found corrupt lock files silently replaced | [#2777](https://github.com/vercel-labs/skills/issues/2777) | [#2779](https://github.com/vercel-labs/skills/pull/2779) |
 | Found unknown options ignored on remove | [#2971](https://github.com/vercel-labs/skills/issues/2971) | [#2987](https://github.com/vercel-labs/skills/pull/2987) |
+| Found long dot runs stalling skill installs | [#3026](https://github.com/vercel-labs/skills/issues/3026) | [#3065](https://github.com/vercel-labs/skills/pull/3065) |
+| Found sync removing skills over invalid package files | [#3048](https://github.com/vercel-labs/skills/issues/3048) | [#3066](https://github.com/vercel-labs/skills/pull/3066) |
+| Found emoji ignored in the skill search | [#3184](https://github.com/vercel-labs/skills/issues/3184) | [#3185](https://github.com/vercel-labs/skills/pull/3185) |
 
 </div>
 
@@ -625,6 +660,12 @@
 | Found stale fixture warnings never firing | [#647](https://github.com/CopilotKit/aimock/issues/647) | [#651](https://github.com/CopilotKit/aimock/pull/651) |
 | Found Cohere embeds ignoring the encoding type | [#673](https://github.com/CopilotKit/aimock/issues/673) | [#674](https://github.com/CopilotKit/aimock/pull/674) |
 | Found text drags swallowed by the drop overlay | [#8681](https://github.com/CopilotKit/CopilotKit/issues/8681) | [#8729](https://github.com/CopilotKit/CopilotKit/pull/8729) |
+| Found duplicate message ids blanking Svelte chats | [#8728](https://github.com/CopilotKit/CopilotKit/issues/8728) | [#8731](https://github.com/CopilotKit/CopilotKit/pull/8731) |
+| Found Ollama image turns missing prompt fixtures | [#684](https://github.com/CopilotKit/aimock/issues/684) | [#693](https://github.com/CopilotKit/aimock/pull/693) |
+| Found Bedrock streams reporting zero output tokens | [#692](https://github.com/CopilotKit/aimock/issues/692) | [#694](https://github.com/CopilotKit/aimock/pull/694) |
+| Found snake case Gemini Live frames rejected | [#736](https://github.com/CopilotKit/aimock/issues/736) | [#741](https://github.com/CopilotKit/aimock/pull/741) |
+| Found Ollama thinking text lost in recordings | [#737](https://github.com/CopilotKit/aimock/issues/737) | [#742](https://github.com/CopilotKit/aimock/pull/742) |
+| Found JSON mode fixtures skipped for three providers | [#706](https://github.com/CopilotKit/aimock/issues/706) | [#743](https://github.com/CopilotKit/aimock/pull/743) |
 
 </div>
 
@@ -645,6 +686,8 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found local servers listening on all interfaces | [#1393](https://github.com/awslabs/nx-plugin-for-aws/issues/1393) | [#1397](https://github.com/awslabs/nx-plugin-for-aws/pull/1397) |
+| Found large orphan clones blocking workspace sync cleanup | [#4400](https://github.com/awslabs/aidlc-workflows/issues/4400) | [#4420](https://github.com/awslabs/aidlc-workflows/pull/4420) |
+| Found large scopes missing CodeKB fingerprints | [#4343](https://github.com/awslabs/aidlc-workflows/issues/4343) | [#4438](https://github.com/awslabs/aidlc-workflows/pull/4438) |
 
 </div>
 
@@ -705,6 +748,7 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found AgentCore chats accepting files Bedrock rejects | [#1922](https://github.com/aws-samples/generative-ai-use-cases/issues/1922) | [#1923](https://github.com/aws-samples/generative-ai-use-cases/pull/1923) |
+| Found ECS task traces never uploaded | [#1139](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/issues/1139) | [#1140](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1140) |
 
 </div>
 
@@ -717,5 +761,47 @@
 | Found Anthropic system prompts joined with commas | [#7167](https://github.com/genkit-ai/genkit/issues/7167) | [#7214](https://github.com/genkit-ai/genkit/pull/7214) |
 | Found zero sampling values dropped from requests | [#7380](https://github.com/genkit-ai/genkit/issues/7380) | [#7435](https://github.com/genkit-ai/genkit/pull/7435) |
 | Found tool descriptions never sent to OpenAI models | [#7583](https://github.com/genkit-ai/genkit/issues/7583) | [#7587](https://github.com/genkit-ai/genkit/pull/7587) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/prebid"><img src="https://github.com/prebid.png?size=40" width="24" height="24" align="absmiddle" alt="Prebid"></a> Prebid</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found storage access credited to the wrong bidder | [#16475](https://github.com/prebid/Prebid.js/issues/16475) | [#16500](https://github.com/prebid/Prebid.js/pull/16500) |
+| Found cached VAST dropped over curly quotes and emoji | [#16510](https://github.com/prebid/Prebid.js/issues/16510) | [#16590](https://github.com/prebid/Prebid.js/pull/16590) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/modelcontextprotocol"><img src="https://github.com/modelcontextprotocol.png?size=40" width="24" height="24" align="absmiddle" alt="Model Context Protocol"></a> Model Context Protocol</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found completion rejections missing JSON RPC codes | [#3155](https://github.com/modelcontextprotocol/inspector/issues/3155) | [#3171](https://github.com/modelcontextprotocol/inspector/pull/3171) |
+| Found repeated names counted twice in deletes | [#5836](https://github.com/modelcontextprotocol/servers/issues/5836) | [#5939](https://github.com/modelcontextprotocol/servers/pull/5939) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/promptfoo"><img src="https://github.com/promptfoo.png?size=40" width="24" height="24" align="absmiddle" alt="Promptfoo"></a> Promptfoo</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found doubled slashes in Vertex request URLs | [#13034](https://github.com/promptfoo/promptfoo/issues/13034) | [#13035](https://github.com/promptfoo/promptfoo/pull/13035) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/microsoft"><img src="https://github.com/microsoft.png?size=40" width="24" height="24" align="absmiddle" alt="Microsoft"></a> Microsoft</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found wait and video tools missing open pages | [#44869](https://github.com/microsoft/playwright/issues/44869) | [#44874](https://github.com/microsoft/playwright/pull/44874) |
 
 </div>
