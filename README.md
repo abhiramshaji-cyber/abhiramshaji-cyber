@@ -22,6 +22,10 @@
 | --- | --- |
 | Fixed failed Deep Scan writes on Windows | [#2662](https://github.com/openai/codex-security/pull/2662) |
 | Rejected Boolean evidence line bounds | [#2869](https://github.com/openai/codex-security/pull/2869) |
+| Excluded Sonar issues with impossible update dates | [#4020](https://github.com/openai/codex-security/pull/4020) |
+| Traced npm manifests with a leading BOM | [#4086](https://github.com/openai/codex-security/pull/4086) |
+| Traced package installs with flags first | [#4087](https://github.com/openai/codex-security/pull/4087) |
+| Escaped terminal control characters in three commands | [#4088](https://github.com/openai/codex-security/pull/4088) |
 
 </div>
 
@@ -38,6 +42,7 @@
 | Fixed .NET builds broken by backslashes | [#5301](https://github.com/aws/jsii/pull/5301) |
 | Fixed memory crash on reasoning replies | [#718](https://github.com/aws/bedrock-agentcore-sdk-python/pull/718) |
 | Fixed CloudTrail diagnosis on large stacks | [#2140](https://github.com/aws/aws-cdk-cli/pull/2140) |
+| Previewed flag changes against the right app | [#2267](https://github.com/aws/aws-cdk-cli/pull/2267) |
 
 </div>
 
@@ -93,6 +98,8 @@
 | Fixed step stack traces in local dev | [#5879](https://github.com/vercel/workflow/pull/5879) |
 | Matched step error frames by source line | [#6093](https://github.com/vercel/workflow/pull/6093) |
 | Fixed Bun world close leaving database open | [#6094](https://github.com/vercel/workflow/pull/6094) |
+| Kept code blocks incomplete until they close | [#851](https://github.com/vercel/streamdown/pull/851) |
+| Retried code highlighters after failed loads | [#852](https://github.com/vercel/streamdown/pull/852) |
 
 </div>
 
@@ -190,6 +197,9 @@
 | Fixed clones under a caller's own Git setup | [#2986](https://github.com/vercel-labs/skills/pull/2986) |
 | Warned when repo privacy checks fail | [#3027](https://github.com/vercel-labs/skills/pull/3027) |
 | Exited 1 when global sources fail | [#3047](https://github.com/vercel-labs/skills/pull/3047) |
+| Explained slashed branch names in tree URLs | [#3277](https://github.com/vercel-labs/skills/pull/3277) |
+| Kept skill selection in reinstall hints | [#3278](https://github.com/vercel-labs/skills/pull/3278) |
+| Added copy mode to lock file installs | [#3279](https://github.com/vercel-labs/skills/pull/3279) |
 
 </div>
 
@@ -247,6 +257,7 @@
 | Matched system prompts on Gemini Live | [#672](https://github.com/CopilotKit/aimock/pull/672) |
 | Restored input tokens in streamed Claude usage | [#691](https://github.com/CopilotKit/aimock/pull/691) |
 | Allowed deferred tools after signed thinking | [#770](https://github.com/CopilotKit/aimock/pull/770) |
+| Stopped server errors on malformed content entries | [#793](https://github.com/CopilotKit/aimock/pull/793) |
 
 </div>
 
@@ -316,6 +327,11 @@
 | Passed fetched mobkoi IDs to bids | [#16597](https://github.com/prebid/Prebid.js/pull/16597) |
 | Closed mobkoi ID requests that never answer | [#16599](https://github.com/prebid/Prebid.js/pull/16599) |
 | Stopped waiting on failed ceeId and tncId requests | [#16596](https://github.com/prebid/Prebid.js/pull/16596) |
+| Applied page detail rules to win pixels | [#16623](https://github.com/prebid/Prebid.js/pull/16623) |
+| Added an urgent wait for RTD auctions | [#16476](https://github.com/prebid/Prebid.js/pull/16476) |
+| Removed the broken winr bid adapter | [#16632](https://github.com/prebid/Prebid.js/pull/16632) |
+| Documented the extra User ID storage keys | [#7056](https://github.com/prebid/prebid.github.io/pull/7056) |
+| Documented the real time data wait setting | [#7097](https://github.com/prebid/prebid.github.io/pull/7097) |
 
 </div>
 
@@ -453,6 +469,11 @@
 | Found Oracle filters ignoring stored JSON types | [#32652](https://github.com/mastra-ai/mastra/issues/32652) | [#33353](https://github.com/mastra-ai/mastra/pull/33353) |
 | Found nested code fences splitting markdown chunks | [#33894](https://github.com/mastra-ai/mastra/issues/33894) | [#34042](https://github.com/mastra-ai/mastra/pull/34042) |
 | Found zero keyword scores for Japanese and Chinese | [#33895](https://github.com/mastra-ai/mastra/issues/33895) | [#34036](https://github.com/mastra-ai/mastra/pull/34036) |
+| Found concurrent thread updates dropping metadata keys | [#32651](https://github.com/mastra-ai/mastra/issues/32651) | [#34103](https://github.com/mastra-ai/mastra/pull/34103) |
+| Found plain date filters deleting every vector | [#34061](https://github.com/mastra-ai/mastra/issues/34061) | [#34156](https://github.com/mastra-ai/mastra/pull/34156) |
+| Found wrong ClickHouse messages on tied timestamps | [#34062](https://github.com/mastra-ai/mastra/issues/34062) | [#34217](https://github.com/mastra-ai/mastra/pull/34217) |
+| Found directory moves deleting unmoved source files | [#34063](https://github.com/mastra-ai/mastra/issues/34063) | [#34158](https://github.com/mastra-ai/mastra/pull/34158) |
+| Found files deleted when moved onto themselves | [#34064](https://github.com/mastra-ai/mastra/issues/34064) | [#34157](https://github.com/mastra-ai/mastra/pull/34157) |
 
 </div>
 
@@ -531,6 +552,8 @@
 | Found X adapter memory growing without bound | [#1247](https://github.com/vercel/chat/issues/1247) | [#1293](https://github.com/vercel/chat/pull/1293) |
 | Found Telegram plain text retries losing link URLs | [#1232](https://github.com/vercel/chat/issues/1232) | [#1306](https://github.com/vercel/chat/pull/1306) |
 | Found Azure image detail settings silently dropped | [#26453](https://github.com/vercel/ai/issues/26453) | [#26478](https://github.com/vercel/ai/pull/26478) |
+| Found failed highlighters never loading again | [#848](https://github.com/vercel/streamdown/issues/848) | [#852](https://github.com/vercel/streamdown/pull/852) |
+| Found streaming code blocks marked complete early | [#850](https://github.com/vercel/streamdown/issues/850) | [#851](https://github.com/vercel/streamdown/pull/851) |
 
 </div>
 
@@ -575,6 +598,7 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found CloudTrail diagnosis gaps on large stacks | [#2139](https://github.com/aws/aws-cdk-cli/issues/2139) | [#2140](https://github.com/aws/aws-cdk-cli/pull/2140) |
+| Found flag previews using the wrong app | [#2266](https://github.com/aws/aws-cdk-cli/issues/2266) | [#2267](https://github.com/aws/aws-cdk-cli/pull/2267) |
 
 </div>
 
@@ -585,9 +609,10 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found null headers sent as text | [#1229](https://github.com/google/adk-js/issues/1229) | [#1241](https://github.com/google/adk-js/pull/1241) |
-| Found prototype names breaking skill sessions | [#1270](https://github.com/google/adk-js/issues/1270) | [#1272](https://github.com/google/adk-js/pull/1272) |
+| Found prototype names breaking skill sessions | [#1270](https://github.com/google/adk-js/issues/1270) | [#1456](https://github.com/google/adk-js/pull/1456) |
 | Found script tool failing on non Error rejections | [#1527](https://github.com/google/adk-js/issues/1527) | [#1528](https://github.com/google/adk-js/pull/1528) |
 | Found credentials sent to opted out operations | [#1316](https://github.com/google/adk-js/issues/1316) | [#1317](https://github.com/google/adk-js/pull/1317) |
+| Found empty user ids listing everyone's sessions | [#1380](https://github.com/google/adk-js/issues/1380) | [#1540](https://github.com/google/adk-js/pull/1540) |
 
 </div>
 
@@ -648,6 +673,8 @@
 | Found long dot runs stalling skill installs | [#3026](https://github.com/vercel-labs/skills/issues/3026) | [#3065](https://github.com/vercel-labs/skills/pull/3065) |
 | Found sync removing skills over invalid package files | [#3048](https://github.com/vercel-labs/skills/issues/3048) | [#3066](https://github.com/vercel-labs/skills/pull/3066) |
 | Found emoji ignored in the skill search | [#3184](https://github.com/vercel-labs/skills/issues/3184) | [#3185](https://github.com/vercel-labs/skills/pull/3185) |
+| Found concurrent writes losing global lock entries | [#2807](https://github.com/vercel-labs/skills/issues/2807) | [#2881](https://github.com/vercel-labs/skills/pull/2881) |
+| Found similar skill names overwriting each other | [#3013](https://github.com/vercel-labs/skills/issues/3013) | [#3111](https://github.com/vercel-labs/skills/pull/3111) |
 
 </div>
 
@@ -667,6 +694,8 @@
 | Found snake case Gemini Live frames rejected | [#736](https://github.com/CopilotKit/aimock/issues/736) | [#741](https://github.com/CopilotKit/aimock/pull/741) |
 | Found Ollama thinking text lost in recordings | [#737](https://github.com/CopilotKit/aimock/issues/737) | [#742](https://github.com/CopilotKit/aimock/pull/742) |
 | Found JSON mode fixtures skipped for three providers | [#706](https://github.com/CopilotKit/aimock/issues/706) | [#743](https://github.com/CopilotKit/aimock/pull/743) |
+| Found Gemini v1 requests returning 404 | [#794](https://github.com/CopilotKit/aimock/issues/794) | [#797](https://github.com/CopilotKit/aimock/pull/797) |
+| Found Gemini batch embedding requests returning 404 | [#795](https://github.com/CopilotKit/aimock/issues/795) | [#797](https://github.com/CopilotKit/aimock/pull/797) |
 
 </div>
 
@@ -719,6 +748,7 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found Gemini output tokens undercounted | [#20923](https://github.com/langfuse/langfuse/issues/20923) | [#21154](https://github.com/langfuse/langfuse/pull/21154) |
+| Found numeric release values breaking observation evals | [#21711](https://github.com/langfuse/langfuse/issues/21711) | [#21723](https://github.com/langfuse/langfuse/pull/21723) |
 
 </div>
 
@@ -762,6 +792,7 @@
 | Found Anthropic system prompts joined with commas | [#7167](https://github.com/genkit-ai/genkit/issues/7167) | [#7214](https://github.com/genkit-ai/genkit/pull/7214) |
 | Found zero sampling values dropped from requests | [#7380](https://github.com/genkit-ai/genkit/issues/7380) | [#7435](https://github.com/genkit-ai/genkit/pull/7435) |
 | Found tool descriptions never sent to OpenAI models | [#7583](https://github.com/genkit-ai/genkit/issues/7583) | [#7587](https://github.com/genkit-ai/genkit/pull/7587) |
+| Found multipart tool response content dropped | [#7211](https://github.com/genkit-ai/genkit/issues/7211) | [#7373](https://github.com/genkit-ai/genkit/pull/7373) |
 
 </div>
 
@@ -773,6 +804,7 @@
 | --- | --- | --- |
 | Found storage access credited to the wrong bidder | [#16475](https://github.com/prebid/Prebid.js/issues/16475) | [#16500](https://github.com/prebid/Prebid.js/pull/16500) |
 | Found cached VAST dropped over curly quotes and emoji | [#16510](https://github.com/prebid/Prebid.js/issues/16510) | [#16590](https://github.com/prebid/Prebid.js/pull/16590) |
+| Found RTD waits running past their limit | [#16445](https://github.com/prebid/Prebid.js/issues/16445) | [#16476](https://github.com/prebid/Prebid.js/pull/16476) |
 
 </div>
 
@@ -804,6 +836,7 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found wait and video tools missing open pages | [#44869](https://github.com/microsoft/playwright/issues/44869) | [#44874](https://github.com/microsoft/playwright/pull/44874) |
+| Found INI config turning secrets into numbers | [#44719](https://github.com/microsoft/playwright/issues/44719) | [#44743](https://github.com/microsoft/playwright/pull/44743) |
 
 </div>
 
