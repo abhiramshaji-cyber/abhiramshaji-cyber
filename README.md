@@ -1,5 +1,5 @@
 <p align="center">
-<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, Firebase, Kubernetes, PostHog, PR-Agent, and 2FastLabs need help with today.</sub>
+<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, Firebase, Kubernetes, PostHog, PR-Agent, 2FastLabs, and Stripe need help with today.</sub>
 </p>
 
 <p align="center">
@@ -309,6 +309,7 @@
 | Fixed turn counts in Linear and Jira comments | [#1082](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1082) |
 | Rejected oversized AgentCore attachments on attach | [#1923](https://github.com/aws-samples/generative-ai-use-cases/pull/1923) |
 | Fixed trace uploads for ECS tasks | [#1140](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1140) |
+| Fixed citation links for folders with spaces | [#1973](https://github.com/aws-samples/generative-ai-use-cases/pull/1973) |
 
 </div>
 
@@ -378,6 +379,7 @@
 | Kept server reasons in pod log errors | [#3193](https://github.com/kubernetes-client/javascript/pull/3193) |
 | Passed V1Status through for every error | [#3194](https://github.com/kubernetes-client/javascript/pull/3194) |
 | Backported the upcoming node count fix to 1.36 | [#10818](https://github.com/kubernetes/autoscaler/pull/10818) |
+| Stopped minikube running sudo for DHCP failures | [#24219](https://github.com/kubernetes/minikube/pull/24219) |
 
 </div>
 
@@ -399,6 +401,16 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Returned Python tool errors to the model | [#720](https://github.com/2FastLabs/agent-squad/pull/720) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/stripe"><img src="https://github.com/stripe.png?size=40" width="24" height="24" align="absmiddle" alt="Stripe"></a> Stripe</h3>
+
+<div align="center">
+
+| Contribution | Merged PR |
+| --- | --- |
+| Fixed Link amounts shown 100x too large | [#557](https://github.com/stripe/link-cli/pull/557) |
 
 </div>
 
@@ -554,6 +566,8 @@
 | Found Azure image detail settings silently dropped | [#26453](https://github.com/vercel/ai/issues/26453) | [#26478](https://github.com/vercel/ai/pull/26478) |
 | Found failed highlighters never loading again | [#848](https://github.com/vercel/streamdown/issues/848) | [#852](https://github.com/vercel/streamdown/pull/852) |
 | Found streaming code blocks marked complete early | [#850](https://github.com/vercel/streamdown/issues/850) | [#851](https://github.com/vercel/streamdown/pull/851) |
+| Found Twilio voice URLs dropping agent paths | [#7325](https://github.com/vercel/eve/issues/7325) | [#8114](https://github.com/vercel/eve/pull/8114) |
+| Found Slack background task failures going unlogged | [#7321](https://github.com/vercel/eve/issues/7321) | [#8114](https://github.com/vercel/eve/pull/8114) |
 
 </div>
 
@@ -769,6 +783,7 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found pod log errors dropping server reasons | [#3188](https://github.com/kubernetes-client/javascript/issues/3188) | [#3193](https://github.com/kubernetes-client/javascript/pull/3193) |
+| Found sudo failing without asking for passwords | [#24218](https://github.com/kubernetes/minikube/issues/24218) | [#24219](https://github.com/kubernetes/minikube/pull/24219) |
 
 </div>
 
@@ -780,6 +795,7 @@
 | --- | --- | --- |
 | Found AgentCore chats accepting files Bedrock rejects | [#1922](https://github.com/aws-samples/generative-ai-use-cases/issues/1922) | [#1923](https://github.com/aws-samples/generative-ai-use-cases/pull/1923) |
 | Found ECS task traces never uploaded | [#1139](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/issues/1139) | [#1140](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1140) |
+| Found citation links breaking on folder spaces | [#1964](https://github.com/aws-samples/generative-ai-use-cases/issues/1964) | [#1973](https://github.com/aws-samples/generative-ai-use-cases/pull/1973) |
 
 </div>
 
@@ -847,5 +863,15 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found log follow exiting on empty logs | [#2492](https://github.com/apple/container/issues/2492) | [#2511](https://github.com/apple/container/pull/2511) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/stripe"><img src="https://github.com/stripe.png?size=40" width="24" height="24" align="absmiddle" alt="Stripe"></a> Stripe</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found some currency amounts inflated 100 times | [#551](https://github.com/stripe/link-cli/issues/551) | [#557](https://github.com/stripe/link-cli/pull/557) |
 
 </div>
