@@ -26,6 +26,7 @@
 | Traced npm manifests with a leading BOM | [#4086](https://github.com/openai/codex-security/pull/4086) |
 | Traced package installs with flags first | [#4087](https://github.com/openai/codex-security/pull/4087) |
 | Escaped terminal control characters in three commands | [#4088](https://github.com/openai/codex-security/pull/4088) |
+| Matched accented names across Unicode spellings | [#4334](https://github.com/openai/codex-security/pull/4334) |
 
 </div>
 
@@ -179,6 +180,10 @@
 | Fixed late linked repos counted as unreviewed | [#4372](https://github.com/awslabs/aidlc-workflows/pull/4372) |
 | Fixed traceability misreading suffixed requirement IDs | [#4398](https://github.com/awslabs/aidlc-workflows/pull/4398) |
 | Fixed comments opening quotes in audit guard | [#4401](https://github.com/awslabs/aidlc-workflows/pull/4401) |
+| Kept nonbreaking hyphens from Word files | [#4653](https://github.com/awslabs/aidlc-workflows/pull/4653) |
+| Kept Excel values under the right headings | [#4659](https://github.com/awslabs/aidlc-workflows/pull/4659) |
+| Skipped Excel cells past the last column | [#4654](https://github.com/awslabs/aidlc-workflows/pull/4654) |
+| Stopped duplicating moved text in Word files | [#4667](https://github.com/awslabs/aidlc-workflows/pull/4667) |
 
 </div>
 
@@ -258,6 +263,8 @@
 | Restored input tokens in streamed Claude usage | [#691](https://github.com/CopilotKit/aimock/pull/691) |
 | Allowed deferred tools after signed thinking | [#770](https://github.com/CopilotKit/aimock/pull/770) |
 | Stopped server errors on malformed content entries | [#793](https://github.com/CopilotKit/aimock/pull/793) |
+| Restored streamed Cohere replies in AI SDK | [#809](https://github.com/CopilotKit/aimock/pull/809) |
+| Reported truncated Responses replies as incomplete | [#810](https://github.com/CopilotKit/aimock/pull/810) |
 
 </div>
 
@@ -310,6 +317,7 @@
 | Rejected oversized AgentCore attachments on attach | [#1923](https://github.com/aws-samples/generative-ai-use-cases/pull/1923) |
 | Fixed trace uploads for ECS tasks | [#1140](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1140) |
 | Fixed citation links for folders with spaces | [#1973](https://github.com/aws-samples/generative-ai-use-cases/pull/1973) |
+| Kept nonbreaking hyphens in Word attachments | [#1965](https://github.com/aws-samples/generative-ai-use-cases/pull/1965) |
 
 </div>
 
@@ -333,6 +341,8 @@
 | Removed the broken winr bid adapter | [#16632](https://github.com/prebid/Prebid.js/pull/16632) |
 | Documented the extra User ID storage keys | [#7056](https://github.com/prebid/prebid.github.io/pull/7056) |
 | Documented the real time data wait setting | [#7097](https://github.com/prebid/prebid.github.io/pull/7097) |
+| Applied page detail rules to eight adapters | [#16664](https://github.com/prebid/Prebid.js/pull/16664) |
+| Accepted bids placed at the converted floor | [#16665](https://github.com/prebid/Prebid.js/pull/16665) |
 
 </div>
 
@@ -732,6 +742,10 @@
 | Found local servers listening on all interfaces | [#1393](https://github.com/awslabs/nx-plugin-for-aws/issues/1393) | [#1397](https://github.com/awslabs/nx-plugin-for-aws/pull/1397) |
 | Found large orphan clones blocking workspace sync cleanup | [#4400](https://github.com/awslabs/aidlc-workflows/issues/4400) | [#4420](https://github.com/awslabs/aidlc-workflows/pull/4420) |
 | Found large scopes missing CodeKB fingerprints | [#4343](https://github.com/awslabs/aidlc-workflows/issues/4343) | [#4438](https://github.com/awslabs/aidlc-workflows/pull/4438) |
+| Found Word nonbreaking hyphens dropped from text | [#4581](https://github.com/awslabs/aidlc-workflows/issues/4581) | [#4653](https://github.com/awslabs/aidlc-workflows/pull/4653) |
+| Found empty Excel strings shifting values | [#4656](https://github.com/awslabs/aidlc-workflows/issues/4656) | [#4659](https://github.com/awslabs/aidlc-workflows/pull/4659) |
+| Found one far Excel cell bloating rows | [#4350](https://github.com/awslabs/aidlc-workflows/issues/4350) | [#4654](https://github.com/awslabs/aidlc-workflows/pull/4654) |
+| Found moved Word text indexed twice | [#4655](https://github.com/awslabs/aidlc-workflows/issues/4655) | [#4667](https://github.com/awslabs/aidlc-workflows/pull/4667) |
 
 </div>
 
