@@ -318,6 +318,7 @@
 | Fixed trace uploads for ECS tasks | [#1140](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1140) |
 | Fixed citation links for folders with spaces | [#1973](https://github.com/aws-samples/generative-ai-use-cases/pull/1973) |
 | Kept nonbreaking hyphens in Word attachments | [#1965](https://github.com/aws-samples/generative-ai-use-cases/pull/1965) |
+| Applied edits to the displayed message version | [#1222](https://github.com/aws-samples/bedrock-chat/pull/1222) |
 
 </div>
 
@@ -343,6 +344,8 @@
 | Documented the real time data wait setting | [#7097](https://github.com/prebid/prebid.github.io/pull/7097) |
 | Applied page detail rules to eight adapters | [#16664](https://github.com/prebid/Prebid.js/pull/16664) |
 | Accepted bids placed at the converted floor | [#16665](https://github.com/prebid/Prebid.js/pull/16665) |
+| Counted CPC clicks from each package's spend | [#2956](https://github.com/prebid/salesagent/pull/2956) |
+| Rejected unreadable pricing values on product forms | [#2955](https://github.com/prebid/salesagent/pull/2955) |
 
 </div>
 
@@ -462,6 +465,9 @@
 | Found span batches lost on one bad span | [#2383](https://github.com/openai/openai-agents-js/issues/2383) | [#2670](https://github.com/openai/openai-agents-js/pull/2670) |
 | Found malformed Trivy and Endor links kept | [#3608](https://github.com/openai/codex-security/issues/3608) | [#3639](https://github.com/openai/codex-security/pull/3639) |
 | Found hosted MCP call names and errors dropped | [#3035](https://github.com/openai/openai-agents-js/issues/3035) | [#3063](https://github.com/openai/openai-agents-js/pull/3063) |
+| Found developer messages breaking Conversations sessions | [#3034](https://github.com/openai/openai-agents-js/issues/3034) | [#3147](https://github.com/openai/openai-agents-js/pull/3147) |
+| Found direct model calls ignoring disabled tracing | [#3137](https://github.com/openai/openai-agents-js/issues/3137) | [#3141](https://github.com/openai/openai-agents-js/pull/3141) |
+| Found X.509 refresh cooldowns ignoring Retry-After | [#3365](https://github.com/openai/openai-node/issues/3365) | [#3366](https://github.com/openai/openai-node/pull/3366) |
 
 </div>
 
@@ -578,6 +584,9 @@
 | Found streaming code blocks marked complete early | [#850](https://github.com/vercel/streamdown/issues/850) | [#851](https://github.com/vercel/streamdown/pull/851) |
 | Found Twilio voice URLs dropping agent paths | [#7325](https://github.com/vercel/eve/issues/7325) | [#8114](https://github.com/vercel/eve/pull/8114) |
 | Found Slack background task failures going unlogged | [#7321](https://github.com/vercel/eve/issues/7321) | [#8114](https://github.com/vercel/eve/pull/8114) |
+| Found Slack card groups exceeding Block Kit limits | [#1389](https://github.com/vercel/chat/issues/1389) | [#1397](https://github.com/vercel/chat/pull/1397) |
+| Found literal WhatsApp asterisks and tildes doubled | [#1390](https://github.com/vercel/chat/issues/1390) | [#1396](https://github.com/vercel/chat/pull/1396) |
+| Found Telegram quotes losing blank lines between paragraphs | [#1391](https://github.com/vercel/chat/issues/1391) | [#1401](https://github.com/vercel/chat/pull/1401) |
 
 </div>
 
@@ -699,6 +708,7 @@
 | Found emoji ignored in the skill search | [#3184](https://github.com/vercel-labs/skills/issues/3184) | [#3185](https://github.com/vercel-labs/skills/pull/3185) |
 | Found concurrent writes losing global lock entries | [#2807](https://github.com/vercel-labs/skills/issues/2807) | [#2881](https://github.com/vercel-labs/skills/pull/2881) |
 | Found similar skill names overwriting each other | [#3013](https://github.com/vercel-labs/skills/issues/3013) | [#3111](https://github.com/vercel-labs/skills/pull/3111) |
+| Found NumberInput stepping after button release | [#2577](https://github.com/vercel-labs/ui/issues/2577) | [#2584](https://github.com/vercel-labs/ui/pull/2584) |
 
 </div>
 
@@ -746,6 +756,7 @@
 | Found empty Excel strings shifting values | [#4656](https://github.com/awslabs/aidlc-workflows/issues/4656) | [#4659](https://github.com/awslabs/aidlc-workflows/pull/4659) |
 | Found one far Excel cell bloating rows | [#4350](https://github.com/awslabs/aidlc-workflows/issues/4350) | [#4654](https://github.com/awslabs/aidlc-workflows/pull/4654) |
 | Found moved Word text indexed twice | [#4655](https://github.com/awslabs/aidlc-workflows/issues/4655) | [#4667](https://github.com/awslabs/aidlc-workflows/pull/4667) |
+| Found LangChain A2A replies failing with thinking | [#1425](https://github.com/awslabs/nx-plugin-for-aws/issues/1425) | [#1433](https://github.com/awslabs/nx-plugin-for-aws/pull/1433) |
 
 </div>
 
@@ -798,6 +809,7 @@
 | --- | --- | --- |
 | Found pod log errors dropping server reasons | [#3188](https://github.com/kubernetes-client/javascript/issues/3188) | [#3193](https://github.com/kubernetes-client/javascript/pull/3193) |
 | Found sudo failing without asking for passwords | [#24218](https://github.com/kubernetes/minikube/issues/24218) | [#24219](https://github.com/kubernetes/minikube/pull/24219) |
+| Found full PVC quotas blocking JobSet Jobs | [#1456](https://github.com/kubernetes-sigs/jobset/issues/1456) | [#1457](https://github.com/kubernetes-sigs/jobset/pull/1457) |
 
 </div>
 
@@ -887,5 +899,15 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found some currency amounts inflated 100 times | [#551](https://github.com/stripe/link-cli/issues/551) | [#557](https://github.com/stripe/link-cli/pull/557) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/meta"><img src="https://github.com/meta.png?size=40" width="24" height="24" align="absmiddle" alt="Meta"></a> Meta</h3>
+
+<div align="center">
+
+| Contribution | Issue | Fix PR |
+| --- | --- | --- |
+| Found misspelled codemod skips silently ignored | [#15599](https://github.com/meta/astryx/issues/15599) | [#15627](https://github.com/meta/astryx/pull/15627) |
 
 </div>
