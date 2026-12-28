@@ -1,5 +1,5 @@
 <p align="center">
-<sub>Just finished my actual job at Botpress. Let me see what AWS, Google, Vercel, ElevenLabs, OpenAI, Microsoft, Supabase, Tailscale, Canonical, Dart, Genkit, CopilotKit, AutoGluon, Prebid, Firebase, Kubernetes, PostHog, PR-Agent, 2FastLabs, and Stripe need help with today.</sub>
+<sub>Just finished my actual job. Let me see what Silicon Valley is cooking.</sub>
 </p>
 
 <p align="center">
