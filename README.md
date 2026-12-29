@@ -184,6 +184,7 @@
 | Kept Excel values under the right headings | [#4659](https://github.com/awslabs/aidlc-workflows/pull/4659) |
 | Skipped Excel cells past the last column | [#4654](https://github.com/awslabs/aidlc-workflows/pull/4654) |
 | Stopped duplicating moved text in Word files | [#4667](https://github.com/awslabs/aidlc-workflows/pull/4667) |
+| Fixed late listed repos counted as unreviewed | [#4528](https://github.com/awslabs/aidlc-workflows/pull/4528) |
 
 </div>
 
@@ -205,6 +206,9 @@
 | Explained slashed branch names in tree URLs | [#3277](https://github.com/vercel-labs/skills/pull/3277) |
 | Kept skill selection in reinstall hints | [#3278](https://github.com/vercel-labs/skills/pull/3278) |
 | Added copy mode to lock file installs | [#3279](https://github.com/vercel-labs/skills/pull/3279) |
+| Timed out skill searches after 10 seconds | [#3310](https://github.com/vercel-labs/skills/pull/3310) |
+| Enforced duplicate and symlink settings on add | [#3342](https://github.com/vercel-labs/skills/pull/3342) |
+| Showed the logo only in interactive find | [#3340](https://github.com/vercel-labs/skills/pull/3340) |
 
 </div>
 
@@ -346,6 +350,8 @@
 | Accepted bids placed at the converted floor | [#16665](https://github.com/prebid/Prebid.js/pull/16665) |
 | Counted CPC clicks from each package's spend | [#2956](https://github.com/prebid/salesagent/pull/2956) |
 | Rejected unreadable pricing values on product forms | [#2955](https://github.com/prebid/salesagent/pull/2955) |
+| Showed deactivation messages with Google sign in | [#2979](https://github.com/prebid/salesagent/pull/2979) |
+| Added a confirmation before deactivating a tenant | [#2958](https://github.com/prebid/salesagent/pull/2958) |
 
 </div>
 
@@ -632,6 +638,7 @@
 | --- | --- | --- |
 | Found CloudTrail diagnosis gaps on large stacks | [#2139](https://github.com/aws/aws-cdk-cli/issues/2139) | [#2140](https://github.com/aws/aws-cdk-cli/pull/2140) |
 | Found flag previews using the wrong app | [#2266](https://github.com/aws/aws-cdk-cli/issues/2266) | [#2267](https://github.com/aws/aws-cdk-cli/pull/2267) |
+| Found changed documents not reingested on redeploy | [#2076](https://github.com/aws/cdk-blocks/issues/2076) | [#2111](https://github.com/aws/cdk-blocks/pull/2111) |
 
 </div>
 
@@ -709,6 +716,8 @@
 | Found concurrent writes losing global lock entries | [#2807](https://github.com/vercel-labs/skills/issues/2807) | [#2881](https://github.com/vercel-labs/skills/pull/2881) |
 | Found similar skill names overwriting each other | [#3013](https://github.com/vercel-labs/skills/issues/3013) | [#3111](https://github.com/vercel-labs/skills/pull/3111) |
 | Found NumberInput stepping after button release | [#2577](https://github.com/vercel-labs/ui/issues/2577) | [#2584](https://github.com/vercel-labs/ui/pull/2584) |
+| Found skill searches hanging for five minutes | [#3280](https://github.com/vercel-labs/skills/issues/3280) | [#3310](https://github.com/vercel-labs/skills/pull/3310) |
+| Found add ignoring duplicate and symlink settings | [#3276](https://github.com/vercel-labs/skills/issues/3276) | [#3342](https://github.com/vercel-labs/skills/pull/3342) |
 
 </div>
 
@@ -757,6 +766,9 @@
 | Found one far Excel cell bloating rows | [#4350](https://github.com/awslabs/aidlc-workflows/issues/4350) | [#4654](https://github.com/awslabs/aidlc-workflows/pull/4654) |
 | Found moved Word text indexed twice | [#4655](https://github.com/awslabs/aidlc-workflows/issues/4655) | [#4667](https://github.com/awslabs/aidlc-workflows/pull/4667) |
 | Found LangChain A2A replies failing with thinking | [#1425](https://github.com/awslabs/nx-plugin-for-aws/issues/1425) | [#1433](https://github.com/awslabs/nx-plugin-for-aws/pull/1433) |
+| Found Excel carriage returns indexed as raw codes | [#4707](https://github.com/awslabs/aidlc-workflows/issues/4707) | [#4710](https://github.com/awslabs/aidlc-workflows/pull/4710) |
+| Found named pipes hanging doctor and workspace detect | [#4370](https://github.com/awslabs/aidlc-workflows/issues/4370) | [#4441](https://github.com/awslabs/aidlc-workflows/pull/4441) |
+| Found practices and learnings written through links | [#4379](https://github.com/awslabs/aidlc-workflows/issues/4379) | [#4442](https://github.com/awslabs/aidlc-workflows/pull/4442) |
 
 </div>
 
