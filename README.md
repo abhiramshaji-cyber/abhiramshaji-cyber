@@ -185,6 +185,9 @@
 | Skipped Excel cells past the last column | [#4654](https://github.com/awslabs/aidlc-workflows/pull/4654) |
 | Stopped duplicating moved text in Word files | [#4667](https://github.com/awslabs/aidlc-workflows/pull/4667) |
 | Fixed late listed repos counted as unreviewed | [#4528](https://github.com/awslabs/aidlc-workflows/pull/4528) |
+| Flagged only findings whose files changed | [#4399](https://github.com/awslabs/aidlc-workflows/pull/4399) |
+| Kept overlapping LangChain agent runs separate | [#1434](https://github.com/awslabs/nx-plugin-for-aws/pull/1434) |
+| Linked S3 checkpoints to their parents | [#1435](https://github.com/awslabs/nx-plugin-for-aws/pull/1435) |
 
 </div>
 
@@ -269,6 +272,7 @@
 | Stopped server errors on malformed content entries | [#793](https://github.com/CopilotKit/aimock/pull/793) |
 | Restored streamed Cohere replies in AI SDK | [#809](https://github.com/CopilotKit/aimock/pull/809) |
 | Reported truncated Responses replies as incomplete | [#810](https://github.com/CopilotKit/aimock/pull/810) |
+| Kept Cohere reasoning separate from answers | [#815](https://github.com/CopilotKit/aimock/pull/815) |
 
 </div>
 
@@ -283,6 +287,7 @@
 | Added dead code checks for the frontend | [#4413](https://github.com/microsoft/PyRIT/pull/4413) |
 | Fixed stale media previews after link changes | [#4585](https://github.com/microsoft/PyRIT/pull/4585) |
 | Validated display groups when reloading scenario results | [#4586](https://github.com/microsoft/PyRIT/pull/4586) |
+| Freed Copilot's stored output for closed terminals | [#354442](https://github.com/microsoft/vscode/pull/354442) |
 
 </div>
 
@@ -323,6 +328,8 @@
 | Fixed citation links for folders with spaces | [#1973](https://github.com/aws-samples/generative-ai-use-cases/pull/1973) |
 | Kept nonbreaking hyphens in Word attachments | [#1965](https://github.com/aws-samples/generative-ai-use-cases/pull/1965) |
 | Applied edits to the displayed message version | [#1222](https://github.com/aws-samples/bedrock-chat/pull/1222) |
+| Kept split characters whole in agent chats | [#1992](https://github.com/aws-samples/generative-ai-use-cases/pull/1992) |
+| Added Claude Sonnet 5.5 Japan profile | [#1991](https://github.com/aws-samples/generative-ai-use-cases/pull/1991) |
 
 </div>
 
@@ -410,6 +417,9 @@
 | --- | --- |
 | Fixed shutdown dropping pending MCP captures | [#6173](https://github.com/PostHog/posthog-js/pull/6173) |
 | Captured source parts in Vercel streams | [#6165](https://github.com/PostHog/posthog-js/pull/6165) |
+| Captured Gemini files and code runs | [#6378](https://github.com/PostHog/posthog-js/pull/6378) |
+| Captured tools offered to OpenAI responses.parse | [#6376](https://github.com/PostHog/posthog-js/pull/6376) |
+| Recorded provider run tool results for Vercel | [#6297](https://github.com/PostHog/posthog-js/pull/6297) |
 
 </div>
 
@@ -430,6 +440,17 @@
 | Contribution | Merged PR |
 | --- | --- |
 | Fixed Link amounts shown 100x too large | [#557](https://github.com/stripe/link-cli/pull/557) |
+
+</div>
+
+<h3 align="center"><a href="https://github.com/meta"><img src="https://github.com/meta.png?size=40" width="24" height="24" align="absmiddle" alt="Meta"></a> Meta</h3>
+
+<div align="center">
+
+| Contribution | Merged PR |
+| --- | --- |
+| Moved option list scroll onto shared listeners | [#15600](https://github.com/meta/astryx/pull/15600) |
+| Fixed links ending in periods or parentheses | [#15668](https://github.com/meta/astryx/pull/15668) |
 
 </div>
 
@@ -484,6 +505,8 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found bot comments pinging people | [#4993](https://github.com/The-PR-Agent/pr-agent/issues/4993) | [#4997](https://github.com/The-PR-Agent/pr-agent/pull/4997) |
+| Found Azure links broken by browser queries | [#5272](https://github.com/The-PR-Agent/pr-agent/issues/5272) | [#5279](https://github.com/The-PR-Agent/pr-agent/pull/5279) |
+| Found code fences breaking the configurations block | [#5341](https://github.com/The-PR-Agent/pr-agent/issues/5341) | [#5345](https://github.com/The-PR-Agent/pr-agent/pull/5345) |
 
 </div>
 
@@ -593,6 +616,8 @@
 | Found Slack card groups exceeding Block Kit limits | [#1389](https://github.com/vercel/chat/issues/1389) | [#1397](https://github.com/vercel/chat/pull/1397) |
 | Found literal WhatsApp asterisks and tildes doubled | [#1390](https://github.com/vercel/chat/issues/1390) | [#1396](https://github.com/vercel/chat/pull/1396) |
 | Found Telegram quotes losing blank lines between paragraphs | [#1391](https://github.com/vercel/chat/issues/1391) | [#1401](https://github.com/vercel/chat/pull/1401) |
+| Found edited Telegram messages treated as new | [#1176](https://github.com/vercel/chat/issues/1176) | [#1426](https://github.com/vercel/chat/pull/1426) |
+| Found large Teams messages losing link URLs | [#1201](https://github.com/vercel/chat/issues/1201) | [#1430](https://github.com/vercel/chat/pull/1430) |
 
 </div>
 
@@ -739,6 +764,7 @@
 | Found JSON mode fixtures skipped for three providers | [#706](https://github.com/CopilotKit/aimock/issues/706) | [#743](https://github.com/CopilotKit/aimock/pull/743) |
 | Found Gemini v1 requests returning 404 | [#794](https://github.com/CopilotKit/aimock/issues/794) | [#797](https://github.com/CopilotKit/aimock/pull/797) |
 | Found Gemini batch embedding requests returning 404 | [#795](https://github.com/CopilotKit/aimock/issues/795) | [#797](https://github.com/CopilotKit/aimock/pull/797) |
+| Found Cohere reasoning replayed as answer text | [#808](https://github.com/CopilotKit/aimock/issues/808) | [#815](https://github.com/CopilotKit/aimock/pull/815) |
 
 </div>
 
@@ -769,6 +795,8 @@
 | Found Excel carriage returns indexed as raw codes | [#4707](https://github.com/awslabs/aidlc-workflows/issues/4707) | [#4710](https://github.com/awslabs/aidlc-workflows/pull/4710) |
 | Found named pipes hanging doctor and workspace detect | [#4370](https://github.com/awslabs/aidlc-workflows/issues/4370) | [#4441](https://github.com/awslabs/aidlc-workflows/pull/4441) |
 | Found practices and learnings written through links | [#4379](https://github.com/awslabs/aidlc-workflows/issues/4379) | [#4442](https://github.com/awslabs/aidlc-workflows/pull/4442) |
+| Found overlapping LangChain runs mixing their state | [#1426](https://github.com/awslabs/nx-plugin-for-aws/issues/1426) | [#1434](https://github.com/awslabs/nx-plugin-for-aws/pull/1434) |
+| Found S3 checkpoints missing their parent link | [#1427](https://github.com/awslabs/nx-plugin-for-aws/issues/1427) | [#1435](https://github.com/awslabs/nx-plugin-for-aws/pull/1435) |
 
 </div>
 
@@ -810,6 +838,7 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found MCP rules checks sending empty files | [#11674](https://github.com/firebase/firebase-tools/issues/11674) | [#11677](https://github.com/firebase/firebase-tools/pull/11677) |
+| Found MCP deploys skipping CLI setup checks | [#11858](https://github.com/firebase/firebase-tools/issues/11858) | [#11876](https://github.com/firebase/firebase-tools/pull/11876) |
 
 </div>
 
@@ -834,6 +863,7 @@
 | Found AgentCore chats accepting files Bedrock rejects | [#1922](https://github.com/aws-samples/generative-ai-use-cases/issues/1922) | [#1923](https://github.com/aws-samples/generative-ai-use-cases/pull/1923) |
 | Found ECS task traces never uploaded | [#1139](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/issues/1139) | [#1140](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/pull/1140) |
 | Found citation links breaking on folder spaces | [#1964](https://github.com/aws-samples/generative-ai-use-cases/issues/1964) | [#1973](https://github.com/aws-samples/generative-ai-use-cases/pull/1973) |
+| Found split Japanese characters garbled in chats | [#1990](https://github.com/aws-samples/generative-ai-use-cases/issues/1990) | [#1992](https://github.com/aws-samples/generative-ai-use-cases/pull/1992) |
 
 </div>
 
@@ -921,5 +951,6 @@
 | Contribution | Issue | Fix PR |
 | --- | --- | --- |
 | Found misspelled codemod skips silently ignored | [#15599](https://github.com/meta/astryx/issues/15599) | [#15627](https://github.com/meta/astryx/pull/15627) |
+| Found links breaking on periods and parentheses | [#15667](https://github.com/meta/astryx/issues/15667) | [#15668](https://github.com/meta/astryx/pull/15668) |
 
 </div>
